@@ -1,0 +1,17 @@
+{
+  "name": "capm2",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/sqlite": "^2.0.4",
+    "@sap/cds": "^9.4.4",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "sqlite3": "^5.0.2"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": tru
+}

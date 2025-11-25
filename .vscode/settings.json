@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "ptpSQLite",
+            "database": "${workspaceFolder:projects}/capm2/ptp.db"
+        }
+    ]
+}
