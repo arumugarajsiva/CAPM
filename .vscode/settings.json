@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
     "sqltools.connections": [
         {
             "previewLimit": 50,
@@ -8,3 +9,15 @@
         }
     ]
 }
+=======
+  // uncomment entries once all libraries have been installed via 'npm install'
+  "eslint.validate": [
+    // "javascript",
+    // "typescript",
+    // "csv",
+    // "csv (semicolon)",
+    // "tab",
+    // "tsv"
+  ]
+}
+>>>>>>> 4f371c1 (second)

@@ -1,0 +1,67 @@
+GET http://localhost:4004/CatalogService/
+
+###
+
+GET http://localhost:4004/CatalogService/$metadata
+
+###
+GET http://localhost:4004/CatalogService/EmployeeSet
+
+###
+GET http://localhost:4004/CatalogService/POs?$expand=Items,PARTNER_GUID
+
+###
+POST http://localhost:4004/CatalogService/EmployeeSet
+Content-Type: application/json
+
+   {
+      "name_First": "Mani",
+      "name_Middle": "S",
+      "name_Last": "Maran",
+      "sex": "M",
+      "language": "EN",
+      "phoneNumber": "9876543210",
+      "email": "abc@gmail.com",
+      "validFrom": null,
+      "validTo": null
+    }
+
+###
+GET http://localhost:4004/CatalogService/EmployeeSet/013bed69-8fcc-4607-ba51-8ccb4b5603e2
+
+###
+PUT http://localhost:4004/CatalogService/EmployeeSet/013bed69-8fcc-4607-ba51-8ccb4b5603e2
+Content-Type: application/json
+
+{
+     "sex": "D",
+      "language": "DE"
+}
+
+###
+PATCH http://localhost:4004/CatalogService/EmployeeSet/bf492ac3-dc61-4677-9e59-56e357516703
+Content-Type: application/json
+
+{
+   "sex": "D",
+      "language": "GE"
+}
+
+###
+GET http://localhost:4004/CatalogService/POs
+
+###
+POST http://localhost:4004/CatalogService/POs
+Content-Type: application/json
+
+{
+      "CURRENCY_CODE": "EUR",
+      "GROSS_AMOUNT": 100,
+      "NET_AMOUNT": 80,
+      "TAX_AMOUNT": 20,
+      "NODE_KEY": "382D927E629JMDG62N11",
+      "PO_ID": "44100100",
+      "PARTNER_GUID_NODE_KEY": "782D927E629JMDG62M11",
+      "LIFECYCLE_STATUS": "A",
+      "OVERALL_STATUS": "B"
+}
